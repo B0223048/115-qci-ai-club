@@ -117,6 +117,7 @@ const WEEKS_DATA = [
 
     ],
     apps: [
+      { title: '剪刀石頭布訓練範本', desc: '', url: 'https://drive.google.com/drive/folders/10CvBLgegtNgdCxk4y1DQLEN2mGTVjLx5?usp=drive_link' },
       { title: 'Teachable Machine', desc: '請於訓練完成後，將模型上傳至GoogleClassroom', url: 'https://teachablemachine.withgoogle.com/' },
       { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
 
