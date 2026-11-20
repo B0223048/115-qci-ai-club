@@ -105,8 +105,45 @@ const WEEKS_DATA = [
 
           ]
   },  
+      {
+    week: '8',
+    date: '2026 年 11 月 20 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdoJYWZO0veJLmp1Sjx-jiyxncWHp5wdfTdRICyfASBa2daew/viewform?usp=dialog', 
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdjcyeq4mfyFnanoYpYLk2Acm0hRPZRmXNAfWJO7lMsnZRSSg/viewform?usp=dialog',
+    companionLesson: '本週任務：5年級 過年',
+    showDataTool: false,
+    videos: [
+      { title: '10252022-Teachable Machine影像辨識資料收集&訓練模型 Part 1 (No. 4)', desc: '', url: 'https://youtu.be/gblhgnD3WBE?si=VdVWXg5U9BZk_BSw' },
+
+    ],
+    apps: [
+      { title: 'Teachable Machine', desc: '請於訓練完成後，將模型上傳至GoogleClassroom', url: 'https://teachablemachine.withgoogle.com/' },
+      { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
+
+          ]
+  }, 
+/*      {
+    week: '9',
+    date: '2026 年 11 月 27 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc_lvkKBodI9-7IrC-ds749ZBIgo2yqvmu4nt4fkLT-0C6F_w/viewform?usp=dialog', 
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSeDU2QGPNFsywADbUW4LB4wVbDxst7TFSiNosfWM4QP5g8I0g/viewform?usp=dialog',
+
+    showDataTool: false,
+    videos: [
+      { title: '10252022-NUWA Lab. MQTT設定&機器人積木程式 Part 2 (No. 4) ', desc: '', url: 'https://youtu.be/Wq9pSfyagXg?si=UF5OyPZu3hzGNQIs' },
+
+    ],
+    apps: [
+      { title: 'QCI&AI平台', desc: '前往 QCI&AI 平台', url: 'https://kws.oaselab.org/qciai/' },
+      { title: '下載CI模型', desc: '休閒旅遊推薦', url: 'https://drive.google.com/file/d/1MXnSbjB4z_k0ftNov5mk2G8dhssx6Yj5/view?usp=sharing' },
+      { title: '女媧實驗室', desc: '積木程式應用', url: 'https://codelab.nuwarobotics.com/koding/file' },
+      { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: '' },
+      { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
+
+          ]
+  }, */
 /*    {
-    week: '7a',//原6a 每次編號都順移一位
+    week: '9a',//原6a 每次編號都順移一位
     date: '2026 年 11 月 6 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSetTnXS0IJLvl-ucEnNRpX70pPba0hMy642QdiydAShGLw6dQ/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSf1eAFrzfUcSRMBkg7Eeo3xX9ph5goE2y8HpK2uECLN-h7TdQ/viewform?usp=dialog',
