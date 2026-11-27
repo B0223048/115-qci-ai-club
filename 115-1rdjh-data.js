@@ -117,15 +117,32 @@ const WEEKS_DATA = [
 
     ],
     apps: [
-      { title: '剪刀石頭布訓練範本', desc: '', url: 'https://drive.google.com/drive/folders/10CvBLgegtNgdCxk4y1DQLEN2mGTVjLx5?usp=drive_link' },
       { title: 'Teachable Machine', desc: '請於訓練完成後，將模型上傳至GoogleClassroom', url: 'https://teachablemachine.withgoogle.com/' },
       { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
 
           ]
   }, 
-/*      {
+       {
     week: '9',
     date: '2026 年 11 月 27 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdsL4kmt2uKBvmWAPEg6JLihiyMZQ4NTR3Ww5PPAdGjLcxZZw/viewform?usp=dialog', 
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc2bj14nlIBLu40lycaphMImUfyXjNvtAyawAkbaw2N4k4DhQ/viewform?usp=dialog',
+    companionLesson: '本週任務：5年級 地動',
+    showDataTool: false,
+    videos: [
+      { title: '05082023-Track A.2 CI Teaching and Learning in Fuzzy Logic', desc: '', url: 'https://www.youtube.com/watch?v=pQd-dFCP2MY' },
+
+    ],
+    apps: [
+      { title: '女媧實驗室', desc: '積木程式應用', url: 'https://codelab.nuwarobotics.com/koding/file' },
+      { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: 'https://drive.google.com/file/d/14ezBwqRU5Ec6aNs4oRKyqwD5S3puEyt_/view?usp=sharing' },
+      { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
+
+          ]
+  }, 
+/*      {
+    week: '10',
+    date: '2026 年 12 月 04 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc_lvkKBodI9-7IrC-ds749ZBIgo2yqvmu4nt4fkLT-0C6F_w/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSeDU2QGPNFsywADbUW4LB4wVbDxst7TFSiNosfWM4QP5g8I0g/viewform?usp=dialog',
 
