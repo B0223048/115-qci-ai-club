@@ -115,7 +115,7 @@ const WEEKS_DATA = [
     date: '2026 年 11 月 11 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLScMSsbjvD7MhLzjuASb-eo0n03GCzWd6BNeEsj9ql6l2xIMsw/viewform?usp=dialog',
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSfSbCYbEjukhaFSk3bfsgVbUkNAKw63cVsVdx456BFtuUxndg/viewform?usp=dialog',
-    //companionLesson: '本週任務：4年級 辦桌/4年級 便利商店',
+    
     videos: [
       { title: '10252022-Teachable Machine影像辨識資料收集&訓練模型 Part 1 (No. 4)', desc: '', url: 'https://youtu.be/gblhgnD3WBE?si=VdVWXg5U9BZk_BSw' },
       { title: '10252022-NUWA Lab. MQTT設定&機器人積木程式 Part 2 (No. 4) ', desc: '', url: 'https://youtu.be/Wq9pSfyagXg?si=UF5OyPZu3hzGNQIs' },
@@ -128,6 +128,24 @@ const WEEKS_DATA = [
       { title: '女媧實驗室', desc: '積木程式應用', url: 'https://codelab.nuwarobotics.com/koding/file' },
       { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: 'https://drive.google.com/file/d/10AvIP_ddRu78t8sN_IqtNaiIPCbdHOzl/view?usp=sharing' },
       { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
+
+          ]
+  },
+    {
+    week: 9,
+    date: '2026 年 12 月 2 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSd9C9dchhyWynUfQfw8XkZcBfknJSK12aW9XU5smtYUGZTLCg/viewform?usp=dialog',
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdS8YgOp2YjB8glTr1jdS9lK5Mb1uUy6QC0dPo1lgbXdkIcxw/viewform?usp=dialog',
+    companionLesson: '本週任務：4年級 辦桌',
+    videos: [
+      { title: '05082023-Track A.2 CI Teaching and Learning in Fuzzy Logic', desc: '', url: 'https://www.youtube.com/watch?v=pQd-dFCP2MY' },
+
+    ],
+    apps: [
+      { title: '剪刀石頭布訓練範本', desc: '', url: 'https://drive.google.com/drive/folders/1oHrysRdszkVs0puxeIjd3z7xCGM3W7lW?usp=sharing' },
+      { title: 'Teachable Machine', desc: '', url: 'https://teachablemachine.withgoogle.com/' },
+      { title: '女媧實驗室', desc: '積木程式應用', url: 'https://codelab.nuwarobotics.com/koding/file' },
+      { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: 'https://drive.google.com/file/d/13ek5xT-8_WjwbjP-7Eupae3NKgd8P3kE/view?usp=sharing' },
 
           ]
   },
