@@ -117,6 +117,7 @@ const WEEKS_DATA = [
 
     ],
     apps: [
+      { title: '剪刀石頭布訓練範本', desc: '', url: 'https://drive.google.com/drive/folders/10CvBLgegtNgdCxk4y1DQLEN2mGTVjLx5?usp=drive_link' },
       { title: 'Teachable Machine', desc: '請於訓練完成後，將模型上傳至GoogleClassroom', url: 'https://teachablemachine.withgoogle.com/' },
       { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
 
@@ -140,7 +141,7 @@ const WEEKS_DATA = [
 
           ]
   }, 
-/*      {
+      {
     week: '10',
     date: '2026 年 12 月 04 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc_lvkKBodI9-7IrC-ds749ZBIgo2yqvmu4nt4fkLT-0C6F_w/viewform?usp=dialog', 
@@ -153,13 +154,13 @@ const WEEKS_DATA = [
     ],
     apps: [
       { title: 'QCI&AI平台', desc: '前往 QCI&AI 平台', url: 'https://kws.oaselab.org/qciai/' },
-      { title: '下載CI模型', desc: '休閒旅遊推薦', url: 'https://drive.google.com/file/d/1MXnSbjB4z_k0ftNov5mk2G8dhssx6Yj5/view?usp=sharing' },
+      { title: '下載CI模型', desc: '休閒旅遊推薦', url: 'https://drive.google.com/file/d/1tPBQXmt1ifhdWx4cz_NdORurRe4QqXQm/view?usp=sharing' },
       { title: '女媧實驗室', desc: '積木程式應用', url: 'https://codelab.nuwarobotics.com/koding/file' },
-      { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: '' },
-      { title: '全國AI專題競賽-Quantum AI 體驗應用組', desc: '歡迎有興趣同學報名參加', url: 'https://sites.google.com/asap.nutn.edu.tw/2026quantumai/home' },
+      { title: '女媧實驗室積木程式應用範例', desc: '於雲端硬碟下載範例於女媧實驗室使用', url: 'https://drive.google.com/file/d/12z1B0kbxQGJ2eJqSz1tYa2kXIbZp7MvO/view?usp=sharing' },
+      
 
           ]
-  }, */
+  }, 
 /*    {
     week: '9a',//原6a 每次編號都順移一位
     date: '2026 年 11 月 6 日',
