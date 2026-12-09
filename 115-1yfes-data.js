@@ -60,11 +60,11 @@ const WEEKS_DATA = [
     showDataTool: false,
     videos: [
       { title: 'TaiMASU校園學生安全示範影片 @ 臺南市仁德國小', desc: '', url: 'https://www.youtube.com/watch?v=skpASJymA3A' },
-      { title: 'TaiMASU 仁德國小場域示範畫面-第一版-1012-2 ', desc: '', url: 'https://www.youtube.com/watch?v=6OwSl-JPwG8' },
+      { title: '臺灣多模態主權AI模型技術 AI守護校園應用 ', desc: '', url: 'https://youtu.be/ZTrFTEimYU8?si=_I82JKdHFbtE8iVE' },
 
     ],
     apps: [
-      { title: '長者陪伴機器人', desc: '多模態AI互動體驗', url: 'https://kws.oaselab.org/ai-guardian-nchc/' },
+      { title: '智慧陪伴機器人', desc: '多模態AI互動體驗', url: 'https://kws.oaselab.org/ai-guardian/' },
         ]
   },
   {
@@ -149,4 +149,42 @@ const WEEKS_DATA = [
 
           ]
   },
+      {
+    week: 10,
+    date: '2026 年 12 月 9 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdP6oQc1jxv_Tz7qRaa5VwIWNmIEKoYrVoMuDDaxc1biZJP4g/viewform?usp=dialog',
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLScixI15M5wEHLTG3ll-JSGCZD7D8gP4Pj9PAnuwrR96ZG31ZA/viewform?usp=dialog',
+    homeworkDrive: 'https://drive.google.com/drive/folders/1oEgzN3-Xawtn8wMvm3RcYJjnFUGRNdgg?usp=sharing',
+    videos: [
+      { title: 'AI機器人教本土語 囡仔嘛願意開喙講臺語 | 公視台語台 | 20231206', desc: '', url: 'https://www.youtube.com/watch?v=fRWG-hPNMQg' },
+
+    ],
+    apps: [
+      { title: 'Canva', desc: '前往製作期末簡報', url: 'https://www.canva.com/zh_tw/' },
+      { title: '永福國小115-1社團課程影片與照片I', desc: '', url: 'https://sites.google.com/asap.nutn.edu.tw/ai-fml-international-academy/activities-in-taiwan/activity-2026/QCIAI-FML-School-Club-2026/YFES-115-1' },
+      { title: '永福國小115-1社團課程照片II', desc: '', url: 'https://drive.google.com/drive/folders/1T-PiCzuPbr2_EK_MdN2cRG79IwKUcqDr?usp=drive_link' },
+      { title: '期末報告建議內容', desc: '', url: 'https://drive.google.com/file/d/1CQqPeLivA_dvyOWbwEekWqOqmxUjQuDz/view?usp=sharing' },
+
+
+          ]
+  },
+/*        {
+    week: 11,
+    date: '2026 年 12 月 16 日',
+    preSurvey: '',
+    postSurvey: '',
+    companionLesson: '本週任務：4年級 便利商店',
+    homeworkDrive: '',
+    videos: [
+      { title: '臺南大學收集語料訓練AI 研發講台語機器人 | 公視台語台 | 20250625', desc: '', url: 'https://www.youtube.com/watch?v=ADbJYYgAP2k' },
+
+    ],
+    apps: [
+      { title: 'Canva', desc: '前往製作期末簡報', url: 'https://www.canva.com/zh_tw/' },
+      { title: '永福國小115-1社團課程影片與照片', desc: '', url: 'https://sites.google.com/asap.nutn.edu.tw/ai-fml-international-academy/activities-in-taiwan/activity-2026/QCIAI-FML-School-Club-2026/YFES-115-1' },
+      { title: '', desc: '', url: '' },
+      { title: '', desc: '', url: '' },
+
+          ]
+  },*/
 ];
