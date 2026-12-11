@@ -85,7 +85,7 @@ const WEEKS_DATA = [
     ]
   },
     {
-    week: '7',
+    week: 7,
     date: '2026 年 11 月 6 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSe7bXUfeIISMSv6onZkR9yh7cyvDfz6wzfcZWpIG4Tfe9c-jQ/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdKKuXRH2fPpRSVMYqufe6CBfJXiRwK9rWbE2WZRkNZIrhGXw/viewform?usp=dialog',
@@ -106,7 +106,7 @@ const WEEKS_DATA = [
           ]
   },  
       {
-    week: '8',
+    week: 8,
     date: '2026 年 11 月 20 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdoJYWZO0veJLmp1Sjx-jiyxncWHp5wdfTdRICyfASBa2daew/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdjcyeq4mfyFnanoYpYLk2Acm0hRPZRmXNAfWJO7lMsnZRSSg/viewform?usp=dialog',
@@ -124,7 +124,7 @@ const WEEKS_DATA = [
           ]
   }, 
        {
-    week: '9',
+    week: 9,
     date: '2026 年 11 月 27 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdsL4kmt2uKBvmWAPEg6JLihiyMZQ4NTR3Ww5PPAdGjLcxZZw/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc2bj14nlIBLu40lycaphMImUfyXjNvtAyawAkbaw2N4k4DhQ/viewform?usp=dialog',
@@ -142,7 +142,7 @@ const WEEKS_DATA = [
           ]
   }, 
       {
-    week: '10',
+    week: 10,
     date: '2026 年 12 月 04 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSc_lvkKBodI9-7IrC-ds749ZBIgo2yqvmu4nt4fkLT-0C6F_w/viewform?usp=dialog', 
     postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSeDU2QGPNFsywADbUW4LB4wVbDxst7TFSiNosfWM4QP5g8I0g/viewform?usp=dialog',
@@ -160,22 +160,39 @@ const WEEKS_DATA = [
       
 
           ]
-  }, 
-/*    {
-    week: '9a',//原6a 每次編號都順移一位
-    date: '2026 年 11 月 6 日',
-    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSetTnXS0IJLvl-ucEnNRpX70pPba0hMy642QdiydAShGLw6dQ/viewform?usp=dialog', 
-    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSf1eAFrzfUcSRMBkg7Eeo3xX9ph5goE2y8HpK2uECLN-h7TdQ/viewform?usp=dialog',
-    companionLesson: '本週任務：n/a',
-    showDataTool: false,
+  },
+        {
+    week: 11,
+    date: '2026 年 12 月 11 日',
+    preSurvey: '',
+    postSurvey: '',
+    companionLesson: '本週任務：6年級 烏鴉食水',
     videos: [
-      { title: '臺南大學、遊戲公司合作 研發AI虛擬機器人 | 公視台語台 | 20241024', desc: '', url: 'https://youtu.be/gF3bSUDE_SQ'},
-      { title: '10292026- 智慧陪伴機器人展示測試(使用義隆電子網路攝影機 - No. 4)', desc: '', url: 'https://youtu.be/OaCIRbtmhy0' },
-      { title: '11202024_台英慧環遊台灣品論地方小吃 by Yu-Hsiang Lee (Version 1-No. 1)', desc: '', url: 'https://www.youtube.com/watch?v=R5gDe5l9YKI&list=PLVf2n3pM4O3FO8c5ysLJnEmse61sAhB5c' },
+      { title: 'AI機器人教本土語 囡仔嘛願意開喙講臺語 | 公視台語台 | 20231206', desc: '', url: 'https://www.youtube.com/watch?v=fRWG-hPNMQg' },
+
     ],
     apps: [
+      { title: 'Canva', desc: '前往製作期末簡報', url: 'https://www.canva.com/zh_tw/' },
+      { title: '115-1社團課程影片與照片I', desc: '', url: 'https://sites.google.com/asap.nutn.edu.tw/ai-fml-international-academy/activities-in-taiwan/activity-2026/QCIAI-FML-School-Club-2026/RDJH-115-1' },
+      { title: '115-1社團課程照片II', desc: '', url: 'https://drive.google.com/drive/folders/1c2jxpbYBApQyFT7lwcsDnEdWceqo_a2_?usp=sharing' },
+      { title: '期末報告建議內容', desc: '', url: 'https://drive.google.com/file/d/15JmgSW4xEmWJ_AtSHVa3lbJ_cJk2HKZi/view?usp=sharing' },
+
+
+          ]
+  },
+/*    {
+    week: '12',
+    date: '2026 年 12 月 18 日',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSetTnXS0IJLvl-ucEnNRpX70pPba0hMy642QdiydAShGLw6dQ/viewform?usp=dialog', 
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSf1eAFrzfUcSRMBkg7Eeo3xX9ph5goE2y8HpK2uECLN-h7TdQ/viewform?usp=dialog',
+    showDataTool: false,
+    videos: [
+      { title: '11202024_台英慧環遊台灣品論地方小吃 by Yu-Hsiang Lee (Version 1-No. 1)', desc: '', url: 'https://www.youtube.com/watch?v=R5gDe5l9YKI&list=PLVf2n3pM4O3FO8c5ysLJnEmse61sAhB5c' },
+      { title: '臺南大學、遊戲公司合作 研發AI虛擬機器人 | 公視台語台 | 20241024', desc: '', url: 'https://youtu.be/gF3bSUDE_SQ'},
+      { title: '臺灣多模態主權AI模型技術 AI守護校園應用', desc: '', url: 'https://www.youtube.com/watch?v=ZTrFTEimYU8' },
+   ],
+    apps: [
       { title: '台英慧', desc: '虛擬人物互動', url: 'https://kws.oaselab.org/t-alice-v2/' },
-      { title: '長者陪伴機器人', desc: '多模態AI互動體驗', url: 'https://kws.oaselab.org/ai-guardian-nchc/' },
       { title: '智慧型陪伴機器人', desc: '多模態AI互動體驗', url: 'https://kws.oaselab.org/ai-guardian/' },
     ],
   },*/
