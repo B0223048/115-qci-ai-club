@@ -164,8 +164,8 @@ const WEEKS_DATA = [
         {
     week: 11,
     date: '2026 年 12 月 11 日',
-    preSurvey: '',
-    postSurvey: '',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSe5j2pf6bLTEqL6udW6RuyhykFRUpmjwgoEw3ouoGJ7g2UjUw/viewform?usp=dialog',
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSenzuCJbu43A5QhVAvE9wSanDNBBFJhZuFA6afXsfQTBjttZg/viewform?usp=dialog',
     companionLesson: '本週任務：6年級 烏鴉食水',
     videos: [
       { title: 'AI機器人教本土語 囡仔嘛願意開喙講臺語 | 公視台語台 | 20231206', desc: '', url: 'https://www.youtube.com/watch?v=fRWG-hPNMQg' },
