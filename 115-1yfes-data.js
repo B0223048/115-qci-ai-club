@@ -168,23 +168,26 @@ const WEEKS_DATA = [
 
           ]
   },
-/*        {
+        {
     week: 11,
     date: '2026 年 12 月 16 日',
-    preSurvey: '',
-    postSurvey: '',
+    preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLScxvhlEvyfmmAtjXL1pF4TFJ8RFRyMhS-yIr5tcYFs82dpWmw/viewform?usp=dialog',
+    postSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSdQhs3CnAEEHqlNB70PF29_rm5zx8td0lcA3PT3y7AeNy2kdQ/viewform?usp=dialog',
     companionLesson: '本週任務：4年級 便利商店',
-    homeworkDrive: '',
+    homeworkDrive: 'https://drive.google.com/drive/folders/1PUYedYFXz8yJmVGJ144e9hu0O2MsWxB2?usp=sharing',
     videos: [
       { title: '臺南大學收集語料訓練AI 研發講台語機器人 | 公視台語台 | 20250625', desc: '', url: 'https://www.youtube.com/watch?v=ADbJYYgAP2k' },
 
     ],
     apps: [
       { title: 'Canva', desc: '前往製作期末簡報', url: 'https://www.canva.com/zh_tw/' },
-      { title: '永福國小115-1社團課程影片與照片', desc: '', url: 'https://sites.google.com/asap.nutn.edu.tw/ai-fml-international-academy/activities-in-taiwan/activity-2026/QCIAI-FML-School-Club-2026/YFES-115-1' },
-      { title: '', desc: '', url: '' },
-      { title: '', desc: '', url: '' },
+      { title: '永福國小115-1社團課程影片與照片I', desc: '', url: 'https://sites.google.com/asap.nutn.edu.tw/ai-fml-international-academy/activities-in-taiwan/activity-2026/QCIAI-FML-School-Club-2026/YFES-115-1' },
+      { title: '永福國小115-1社團課程照片II', desc: '', url: 'https://drive.google.com/drive/folders/1T-PiCzuPbr2_EK_MdN2cRG79IwKUcqDr?usp=drive_link' },
+      { title: '期末報告建議內容', desc: '', url: 'https://drive.google.com/file/d/1CQqPeLivA_dvyOWbwEekWqOqmxUjQuDz/view?usp=sharing' },
+      { title: '期末報告簡報範例', desc: '', url: 'https://drive.google.com/file/d/1lPp6WCc9wuMYrm8vHiBe1gEuLCfIAi0g/view?usp=sharing' },
+      { title: '期末報告講稿範例', desc: '', url: 'https://drive.google.com/file/d/1agdWnUxvDfQLMdjXiBcACjxy8OmioW7P/view?usp=sharing' },
+
 
           ]
-  },*/
+  },
 ];
