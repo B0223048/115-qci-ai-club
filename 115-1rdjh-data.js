@@ -180,7 +180,7 @@ const WEEKS_DATA = [
 
           ]
   },
-/*    {
+   {
     week: '12',
     date: '2026 年 12 月 18 日',
     preSurvey: 'https://docs.google.com/forms/d/e/1FAIpQLSetTnXS0IJLvl-ucEnNRpX70pPba0hMy642QdiydAShGLw6dQ/viewform?usp=dialog', 
@@ -195,5 +195,5 @@ const WEEKS_DATA = [
       { title: '台英慧', desc: '虛擬人物互動', url: 'https://kws.oaselab.org/t-alice-v2/' },
       { title: '智慧型陪伴機器人', desc: '多模態AI互動體驗', url: 'https://kws.oaselab.org/ai-guardian/' },
     ],
-  },*/
+  },
 ];
